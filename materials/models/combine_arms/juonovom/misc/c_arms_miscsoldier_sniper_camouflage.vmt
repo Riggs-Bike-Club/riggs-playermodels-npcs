@@ -1,0 +1,12 @@
+"vertexlitgeneric"
+{
+	"$baseTexture" "models/combine_arms/juonovom/misc/c_arms_miscsoldier_sniper_camouflage"
+	"$bumpmap" "models/combine_arms/juonovom/misc/c_arms_miscsoldier_sniper_camouflage_normal"
+
+	"$halflambert" 1
+	"$translucent" 1
+	"$alpha" 1
+	"$model" 1
+	"$nocull" 1
+
+}

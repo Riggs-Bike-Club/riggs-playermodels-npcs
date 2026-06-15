@@ -1,0 +1,16 @@
+"VertexLitGeneric"
+{
+$baseTexture "models\DPFilms\Metropolice\TF2police\gloves_b"
+$bumpmap "models\DPFilms\Metropolice\TF2police\gloves_n"
+
+$phong "1"
+$phongexponent "15"
+$phongboost ".5"	
+$lightwarptexture "models\DPFilms\Metropolice\TF2police\lightwarp"
+$phongfresnelranges	"[2 1 5]"
+$halflambert "1"
+
+$rimlight "1"
+$rimlightexponent "4"
+$rimlightboost "2"
+}

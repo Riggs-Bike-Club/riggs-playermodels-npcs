@@ -1,0 +1,8 @@
+"vertexlitgeneric"
+{
+	"$baseTexture" "models/combine_arms/juonovom/Misc/c_arms_miscsoldier_sniper"
+	"$bumpmap" "models/combine_arms/juonovom/Misc/c_arms_miscsoldier_sniper_normal"
+
+	"$halflambert" 1
+	"$model" "1"
+}

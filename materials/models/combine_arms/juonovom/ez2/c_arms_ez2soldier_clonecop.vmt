@@ -1,0 +1,18 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "Models/combine_arms/juonovom/EZ2/c_arms_ez2soldier_clonecop"
+	"$bumpmap" "models/combine_arms/juonovom/base/c_arms_basesoldier_elite_normal"
+	"$model" "1"
+	"$selfillum" "1"
+	"$selfillummask" "Models/combine_arms/juonovom/EZ2/c_arms_ez2soldier_clonecop_ilum"
+	"$selfillumtint" "[2 1 1]"
+	"$phong" "1"
+	"$phongboost" "5"
+	"$halflambert" "1"
+	"$phongexponenttexture" "models/combine_soldier/combine_elite_phong"
+	"$phongalbedotint" "1"										
+	"$phongfresnelranges"	"[.1 .5  1]"
+}
+
+
+

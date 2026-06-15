@@ -1,0 +1,15 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" 	"Models/combine_arms/juonovom/TL/c_arms_tlsoldier_leaves1"
+	"$bumpmap" "Models/combine_arms/juonovom/base/c_arms_basesoldier_normal"
+	"$surfaceprop" "flesh"
+	"$model" 1
+	"$phong" "1"
+	"$phongexponent" "30"
+	"$phongboost" "1"
+	"$phongfresnelranges" "[0.1 2.1 5.1]"
+	"$phongalbedotint" "1"
+}
+
+
+

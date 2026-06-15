@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+$basetexture "models\DPFilms\Metropolice\Shared\black"
+$lightwarptexture "models\DPFilms\Metropolice\TF2police\lightwarp"
+}

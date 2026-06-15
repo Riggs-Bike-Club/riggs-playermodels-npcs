@@ -1,0 +1,16 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models/combine_arms/juonovom/Misc/c_arms_miscsoldier_prisonguard_shotgunner_revamped"
+	"$bumpmap" "models/combine_arms/juonovom/Misc/c_arms_miscsoldier_prisonguard_shotgunner_revamped_normal"
+	"$surfaceprop" "flesh"
+	"$selfillum" 1
+	"$model" 1
+	"$phong" "1"
+	"$phongexponent" "30"
+	"$phongboost" "1"
+	"$phongfresnelranges" "[0.1 2.1 5.1]"
+	"$phongalbedotint" "1"
+}
+
+
+

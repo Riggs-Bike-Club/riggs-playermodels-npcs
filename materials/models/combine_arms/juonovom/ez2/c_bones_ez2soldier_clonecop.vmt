@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"models/combine_arms/juonovom/ez2/c_bones_ez2soldier_clonecop"
+	"$surfaceprop"	"default"
+	"$halflambert"	1
+	"$model"	1
+	"$phong" "1"
+	"$phongboost" "5"
+	"$phongalbedotint" "1"										
+	"$phongfresnelranges"	"[.1 .5  1]"
+}
